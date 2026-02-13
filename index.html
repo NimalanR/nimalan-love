@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="center-box">
+    <h1>Devi 💕</h1>
+    <h2>Will you be my Valentine?</h2>
+
+    <p>
+        Proposed on <b>29 August 2024</b> 💍 <br>
+        Forever us 💖
+    </p>
+
+    <div class="buttons">
+        <button class="yes" onclick="goNext()">YES 💘</button>
+        <button class="no" onmouseover="moveNo(this)">NO 🙈</button>
+    </div>
+</div>
+
+<script>
+    function goNext() {
+        window.location.href = "love.html";
+    }
+
+    function moveNo(btn) {
+        btn.style.position = "absolute";
+        btn.style.left = Math.random() * 80 + "%";
+        btn.style.top = Math.random() * 80 + "%";
+    }
+</script>
+
+</body>
+</html>
